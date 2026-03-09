@@ -1,0 +1,12 @@
+streamlit>=1.25
+ultralytics>=8.0.0
+insightface>=0.7
+opencv-python>=4.8
+numpy>=1.23
+pillow>=9.5
+pandas>=2.0
+scikit-learn>=1.2
+onnxruntime>=1.15
+#optional for gpu
+onnxruntime-gpu>=1.15
+torch>=2.0

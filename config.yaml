@@ -1,0 +1,5 @@
+model_path: models/yolov8s-face-lindevs.pt
+known_faces_dir: models/known_faces/
+db_path: logs/entry_logs.db
+ip_camera_url: ""
+confidence_threshold: 0.5

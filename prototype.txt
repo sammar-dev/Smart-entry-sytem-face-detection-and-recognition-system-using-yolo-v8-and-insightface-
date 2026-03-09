@@ -1,0 +1,14 @@
+smart-entry-system/
+├── app.py                   # Main entry point for Streamlit
+├── pages/
+│   ├── live_camera.py       # Real-time camera stream
+│   ├── known_faces.py       # Manage known faces
+│   ├── records.py           # View and export records
+├── recognition.py           # Face detection & recognition logic
+├── database.py              # SQLite database functions
+├── models/
+│   ├── yolov8s.pt           # YOLOv8 model
+│   ├── buffalo_l/           # InsightFace model
+│   └── known_faces/         # Enrolled faces
+├── requirements.txt
+└── README.md
